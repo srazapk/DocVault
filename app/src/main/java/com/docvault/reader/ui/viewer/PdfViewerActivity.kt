@@ -257,19 +257,33 @@ class PdfViewerActivity : AppCompatActivity() {
     }
 
     private fun shareDocument() {
-        if (documentPath.isEmpty()) return
-        val file = File(documentPath)
-        val uri = androidx.core.content.FileProvider.getUriForFile(
-            this, "${packageName}.fileprovider", file
-        )
-        startActivity(Intent.createChooser(
-            Intent(Intent.ACTION_SEND).apply {
-                type = "application/pdf"
-                putExtra(Intent.EXTRA_STREAM, uri)
-                addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
-            },
-            "Share $documentTitle"
-        ))
+        try {
+            val shareUri: Uri = if (documentPath.isNotEmpty()) {
+                androidx.core.content.FileProvider.getUriForFile(
+                    this, "${packageName}.fileprovider", File(documentPath)
+                )
+            } else {
+                val srcUri = Uri.parse(uriString)
+                val name = documentTitle.ifEmpty { "document" }
+                    .replace(Regex("[^a-zA-Z0-9._-]"), "_") + ".pdf"
+                val cacheFile = File(cacheDir, name)
+                contentResolver.openInputStream(srcUri)?.use { it.copyTo(cacheFile.outputStream()) }
+                androidx.core.content.FileProvider.getUriForFile(
+                    this, "${packageName}.fileprovider", cacheFile
+                )
+            }
+            val mimeType = contentResolver.getType(Uri.parse(uriString)) ?: "application/pdf"
+            startActivity(Intent.createChooser(
+                Intent(Intent.ACTION_SEND).apply {
+                    type = mimeType
+                    putExtra(Intent.EXTRA_STREAM, shareUri)
+                    addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                },
+                "Share $documentTitle"
+            ))
+        } catch (e: Exception) {
+            Toast.makeText(this, "Cannot share: ${e.message}", Toast.LENGTH_SHORT).show()
+        }
     }
 
     private fun showColorPicker() {
