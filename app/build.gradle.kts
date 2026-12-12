@@ -18,6 +18,15 @@ android {
         vectorDrawables.useSupportLibrary = true
     }
 
+    signingConfigs {
+        create("docvault") {
+            storeFile = file("keystore.jks")
+            storePassword = "docvault_2024"
+            keyAlias = "docvault"
+            keyPassword = "docvault_2024"
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = true
@@ -26,11 +35,11 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName("docvault")
         }
         debug {
-            applicationIdSuffix = ".debug"
             isDebuggable = true
+            signingConfig = signingConfigs.getByName("docvault")
         }
     }
 
