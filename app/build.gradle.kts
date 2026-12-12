@@ -100,10 +100,10 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3")
 
     // PDF Viewer (PdfiumAndroid wrapper)
-    implementation("com.github.barteksc:android-pdf-viewer:3.1.0-beta.1")
+    implementation("com.github.barteksc:AndroidPdfViewer:3.1.0-beta.1")
 
     // PDF Editing / Box
-    implementation("com.tom_roush:pdfbox-android:2.0.26.0")
+    implementation("com.tom-roush:pdfbox-android:2.0.27.0")
 
     // Image loading
     implementation("com.github.bumptech.glide:glide:4.16.0")
