@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_edit"
+        android:title="Edit"
+        android:icon="@drawable/ic_edit"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_bookmark"
+        android:title="Bookmark"
+        android:icon="@drawable/ic_bookmark_add"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_night"
+        android:title="Night Mode"
+        android:icon="@drawable/ic_night"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_share"
+        android:title="Share"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_goto_page"
+        android:title="Go to Page"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_save_annotations"
+        android:title="Save Annotations"
+        app:showAsAction="never" />
+
+</menu>

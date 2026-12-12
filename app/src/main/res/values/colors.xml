@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="md_primary">#1565C0</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#BBDEFB</color>
+    <color name="md_on_primary_container">#001D36</color>
+    <color name="md_secondary">#1976D2</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#D6E4FF</color>
+    <color name="md_on_secondary_container">#001B3F</color>
+    <color name="md_tertiary">#0288D1</color>
+    <color name="md_on_tertiary">#FFFFFF</color>
+    <color name="md_error">#B00020</color>
+    <color name="md_on_error">#FFFFFF</color>
+    <color name="md_background">#F8F9FF</color>
+    <color name="md_on_background">#1A1C1E</color>
+    <color name="md_surface">#FFFFFF</color>
+    <color name="md_on_surface">#1A1C1E</color>
+    <color name="md_surface_variant">#F1F4FB</color>
+    <color name="md_on_surface_variant">#44474E</color>
+    <color name="md_outline">#74777F</color>
+    <color name="md_outline_variant">#C4C7CF</color>
+
+    <!-- Dark theme -->
+    <color name="md_primary_dark">#90CAF9</color>
+    <color name="md_on_primary_dark">#00325A</color>
+    <color name="md_primary_container_dark">#004880</color>
+    <color name="md_on_primary_container_dark">#D1E4FF</color>
+    <color name="md_background_dark">#1A1C1E</color>
+    <color name="md_on_background_dark">#E2E2E6</color>
+    <color name="md_surface_dark">#1A1C1E</color>
+    <color name="md_on_surface_dark">#E2E2E6</color>
+    <color name="md_surface_variant_dark">#44474E</color>
+    <color name="md_on_surface_variant_dark">#C4C7CF</color>
+    <color name="md_outline_dark">#8E9199</color>
+
+    <!-- File type colors -->
+    <color name="color_pdf">#E53935</color>
+    <color name="color_word">#1565C0</color>
+    <color name="color_excel">#2E7D32</color>
+    <color name="color_ppt">#E65100</color>
+    <color name="color_text">#546E7A</color>
+    <color name="color_image">#6A1B9A</color>
+    <color name="color_generic">#455A64</color>
+</resources>

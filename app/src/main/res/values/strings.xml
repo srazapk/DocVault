@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DocVault</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_recent">Recent</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_title">Storage Access Required</string>
+    <string name="permission_storage_msg">DocVault needs storage access to browse and open your documents.</string>
+    <string name="permission_grant">Grant Permission</string>
+    <string name="permission_denied">Permission denied. Some features may not work.</string>
+
+    <!-- PDF Viewer -->
+    <string name="edit_mode_on">Edit mode enabled</string>
+    <string name="edit_mode_off">Edit mode disabled</string>
+    <string name="bookmark_saved">Bookmark saved</string>
+    <string name="annotations_saved">Annotations saved</string>
+    <string name="page_counter">%1$d / %2$d</string>
+
+    <!-- Tools -->
+    <string name="tool_highlight">Highlight</string>
+    <string name="tool_underline">Underline</string>
+    <string name="tool_strikethrough">Strikethrough</string>
+    <string name="tool_draw">Draw</string>
+    <string name="tool_rectangle">Rectangle</string>
+    <string name="tool_note">Note</string>
+
+    <!-- Messages -->
+    <string name="no_documents">No documents found</string>
+    <string name="no_recent">No recent documents</string>
+    <string name="no_bookmarks">No bookmarks yet</string>
+    <string name="error_open_file">Cannot open this file</string>
+    <string name="clear_history">Clear History</string>
+    <string name="clear_history_msg">Remove all recent documents?</string>
+
+    <!-- Settings -->
+    <string name="settings_theme">Theme</string>
+    <string name="settings_light">Light</string>
+    <string name="settings_dark">Dark</string>
+    <string name="settings_system">System</string>
+    <string name="settings_pdf">PDF Viewer</string>
+    <string name="settings_horizontal_scroll">Horizontal Scroll</string>
+    <string name="settings_snap_pages">Snap to Pages</string>
+    <string name="settings_night_mode">Night Mode</string>
+    <string name="settings_double_page">Double Page (Landscape)</string>
+    <string name="settings_keep_screen">Keep Screen On</string>
+    <string name="settings_font_size">Text Font Size</string>
+</resources>
