@@ -33,9 +33,9 @@ class SettingsFragment : Fragment() {
         lifecycleScope.launch {
             val theme = prefs.theme.first()
             binding.rgTheme.check(when (theme) {
-                PreferencesManager.THEME_LIGHT -> R.id.rbLight
-                PreferencesManager.THEME_DARK -> R.id.rbDark
-                else -> R.id.rbSystem
+                PreferencesManager.THEME_LIGHT -> R.id.rb_light
+                PreferencesManager.THEME_DARK -> R.id.rb_dark
+                else -> R.id.rb_system
             })
             binding.switchHorizontalScroll.isChecked = prefs.pdfScrollHorizontal.first()
             binding.switchSnapPages.isChecked = prefs.pdfSnapPage.first()
@@ -49,8 +49,8 @@ class SettingsFragment : Fragment() {
     private fun setupListeners() {
         binding.rgTheme.setOnCheckedChangeListener { _, checkedId ->
             val theme = when (checkedId) {
-                R.id.rbLight -> PreferencesManager.THEME_LIGHT
-                R.id.rbDark -> PreferencesManager.THEME_DARK
+                R.id.rb_light -> PreferencesManager.THEME_LIGHT
+                R.id.rb_dark -> PreferencesManager.THEME_DARK
                 else -> PreferencesManager.THEME_SYSTEM
             }
             lifecycleScope.launch { prefs.setTheme(theme) }

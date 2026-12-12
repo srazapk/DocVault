@@ -125,7 +125,7 @@ class PdfViewerActivity : AppCompatActivity() {
                         binding.progressBar.isVisible = false
                     }
                     .onPageChange { page, _ ->
-                        currentPage = page
+                        this@PdfViewerActivity.currentPage = page
                         updatePageCounter()
                         updateAnnotationOverlay()
                         saveProgress()
